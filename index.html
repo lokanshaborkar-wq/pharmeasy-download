@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Opening PharmEasy...</title>
+  <script>
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.phonegap.rxpal";
+    } else if (/iPhone|iPad|iPod/.test(userAgent)) {
+      window.location.href = "https://apps.apple.com/in/app/pharmeasy-healthcare-app/id982432643";
+    } else {
+      window.location.href = "https://pharmeasy.in";
+    }
+  </script>
+</head>
+<body>
+  <p>Redirecting to PharmEasy...</p>
+</body>
+</html>
